@@ -1,0 +1,92 @@
+.x1{
+    text-align: center;
+}
+
+.x2{
+    height: 50%;
+    width: 700px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin: auto;
+    background-color: rgb(13, 0, 26);
+    border-radius: 10%;
+}
+.x3{
+    height: 25%;
+    width: 500px;
+    margin: auto;
+}
+.x4{
+    
+    height: auto;
+    width: 70%;
+    border: 15px;
+    margin: auto;
+    background-color: aliceblue;
+    border-radius: 10%;
+    border-color: rgb(125, 58, 191);
+}
+
+body{
+   background-image: url("../img/sb.jpg");
+}
+
+
+tr{
+    background-color: aliceblue;
+    color: rgb(13, 0, 26);
+}
+td{
+    background-color: aliceblue;
+    color: rgb(13, 0, 26);
+}
+table{
+    text-align: center;
+    background-color: aliceblue;
+    color: rgb(13, 0, 26);
+}
+h2{
+    background-color: aliceblue;
+    color: rgb(13, 0, 26);
+}
+#tabelaConcorrentes {
+  margin: 20px auto; 
+  width: 80%;       
+  border-collapse: collapse; 
+}
+
+#tabelaConcorrentes th,
+#tabelaConcorrentes td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+#tabelaConcorrentes thead {
+  background-color: #f2f2f2;
+}
+
+#tabelaConcorrentes tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+#tabelaConcorrentes tbody tr:hover {
+  background-color: #e0f7fa;
+}
+
+.btn-purple {
+  background-color: #6f42c1;
+  color: rgb(255, 255, 255);
+}
+.btn-purple:hover {
+  background-color: #5a32a3;
+  color: rgb(255, 255, 255);
+}
+.btn-lilac {
+  background-color: purple;
+  color: rgb(255, 255, 255);
+}
+.btn-lilac:hover {
+  background-color: purple;
+  color: rgb(255, 255, 255);
+}
